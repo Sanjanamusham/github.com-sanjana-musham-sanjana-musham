@@ -1,155 +1,135 @@
-# github.com-sanjana-musham-sanjana-musham# Hi, I'm Sanjana Musham 👋
+# Hi, I'm Sanjana Musham 👋
 
-## Full Stack Developer | MEAN Stack Developer
+### Aspiring SOC Analyst | Cybersecurity Learner | Software Development Background
 
-Software Engineer with 1+ year of experience building SaaS-based web applications using Angular, Node.js, Express.js, and MongoDB.
+I'm a software developer transitioning into Cybersecurity, with 1+ year of experience working with web applications and full-stack technologies.
 
-I specialize in developing scalable frontend applications, REST APIs, secure authentication systems, and business-driven web solutions.
+Currently, I'm focusing on **Security Operations, SIEM, Threat Detection, Incident Investigation, and Network Security** through hands-on labs, practical exercises, and continuous learning.
 
----
-
-## 🚀 About Me
-
-- 💻 Full Stack Developer specializing in MEAN Stack
-- 🌱 Experienced in Angular, Node.js, Express.js, MongoDB
-- 🔐 Implemented JWT Authentication and Role-Based Access Control
-- 📊 Worked on BI dashboards and reporting solutions using MySQL
-- ⚡ Experience building SaaS applications and enterprise workflows
-- 🤝 Passionate about clean code, problem solving, and scalable solutions
-
+I believe in learning by doing, documenting my progress, and building practical projects that demonstrate my technical skills.
 
 ---
 
-## 🛠 Technical Skills
+## 🔐 Cybersecurity Learning Focus
 
-### Frontend
+- 🛡️ Security Operations Center (SOC) Fundamentals
+- 🔎 SIEM Monitoring and Log Analysis
+- 🚨 Security Alert Investigation and Incident Response
+- 🧩 Threat Detection and Analysis
+- 🌐 Networking Fundamentals and Network Security
+- 🐧 Linux and Windows Administration
+- 🔍 Vulnerability Assessment and Web Application Security
 
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+---
 
+## 🧪 Hands-on Projects
+
+### 1. SOC Alert Investigation & Incident Response Lab
+
+**Tools:** Splunk Enterprise | Windows Server | Kali Linux | Windows Event Logs
+
+A hands-on SOC lab built in an isolated virtual environment to practice security monitoring, log analysis, alert detection, and incident investigation.
+
+**What I practiced:**
+- Configuring Splunk and collecting Windows event logs.
+- Monitoring authentication events and security activity.
+- Investigating failed login attempts (Event ID 4625).
+- Creating and testing security alerts.
+- Analyzing event data and documenting investigation findings.
+- Understanding the incident investigation workflow.
+
+📂 [View SOC Alert Investigation Lab](./projects/soc-alert-investigation-lab)
+
+---
+
+## 💻 Previous Professional Experience
+
+### Full Stack / MEAN Stack Development
+
+**Technologies:** Angular | TypeScript | Node.js | Express.js | MongoDB
+
+Worked on SaaS-based applications and enterprise workflows, gaining practical experience in:
+
+- Developing frontend features using Angular and TypeScript.
+- Working with REST APIs and backend integrations.
+- Implementing JWT authentication and Role-Based Access Control.
+- Performing CRUD operations and application bug fixes.
+- Troubleshooting application issues and supporting software releases.
+
+**Projects worked on:**
+- Sun Portal – HR Management System
+- Konnect@Properties – Property Management Platform
+
+---
+
+## 🛠️ Technical Skills
+
+### Cybersecurity & SOC
+- SOC Fundamentals
+- SIEM – Splunk
+- Windows Event Log Analysis
+- Security Alert Investigation
+- Incident Response Fundamentals
+- Threat Detection Fundamentals
+
+### Operating Systems
+- Windows
+- Linux
+- Kali Linux
+
+### Networking
+- TCP/IP
+- DNS
+- DHCP
+- ARP
+- OSI Model
+- VLAN Fundamentals
+- Network Troubleshooting
+
+### Development Background
 - Angular
 - TypeScript
-- RxJS
-- HTML5
-- CSS3
-- Bootstrap
-- Angular Material
-
-
-### Backend
-
-![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-
+- JavaScript
 - Node.js
 - Express.js
-- REST APIs
-- JWT Authentication
-- API Integration
-
-
-### Database
-
 - MongoDB
-- Mongoose
 - MySQL
 
-
 ### Tools
-
-- Git
-- GitHub
+- Splunk Enterprise
+- VMware Workstation
+- Git & GitHub
 - Postman
-- VS Code
-- Agile SCRUM
-
-
----
-
-# 💼 Featured Projects
-
-
-## 🏢 Sun Portal - HR Management System
-
-Full Stack SaaS Application
-
-### Technologies
-
-Angular | Node.js | Express.js | MongoDB | JWT
-
-
-### Features
-
-- Employee Management
-- Leave Management
-- Attendance
-- Payroll workflows
-- Vendor Management
-- Invoice Management
-- Role Based Access Control
-- REST API Integration
-
+- Visual Studio Code
+- Cisco Packet Tracer
 
 ---
 
-## 🏠 Konnect@Properties
+## 📚 Currently Learning
 
-Property Management Platform
-
-### Technologies
-
-Angular | Node.js | Express.js | MongoDB
-
-
-### Features
-
-- Property Management
-- Unit Management
-- Service Requests
-- User Roles
-- CRUD Operations
-- Search and Filtering
-- Pagination
-- API Integration
-
+- SOC Analyst Level 1 Skills
+- SIEM Monitoring and Detection
+- MITRE ATT&CK Framework
+- Windows Security Events
+- Network Security
+- Incident Investigation
+- Vulnerability Assessment and Bug Bounty Fundamentals
 
 ---
 
-## 📊 BI Dashboard & Reporting
+## 📈 My Learning Journey
 
-### Technologies
+I use GitHub to document my cybersecurity learning journey, share hands-on projects, maintain technical notes, and demonstrate the skills I develop through practical exercises.
 
-MySQL | X-Plot | X-Report
-
-
-### Features
-
-- KPI Dashboard Development
-- Business Reports
-- Data Visualization
-- Query Optimization
-
+My goal is to grow into a Security Operations role and continuously improve my ability to identify, investigate, and respond to security threats.
 
 ---
 
-# 📈 GitHub Activity
+## 📫 Connect With Me
 
-I continuously practice:
-
-- Data Structures & Algorithms
-- SQL
-- Backend Development
-- Frontend Architecture
-
+- **LinkedIn:** [linkedin.com/in/sanjana-musham333](https://www.linkedin.com/in/sanjana-musham333)
+- **GitHub:** [github.com/Sanjanamusham](https://github.com/Sanjanamusham)
 
 ---
 
-# 📫 Connect With Me
-
-LinkedIn: www.linkedin.com/in/sanjana-musham333
-
-
-Email: sanjanamusham0103@gmail.com
-
-
----
-
-⭐ Thanks for visiting my profile!
+⭐ Thanks for visiting my profile! Feel free to explore my projects and learning notes.
