@@ -38,7 +38,7 @@ A hands-on SOC lab built in an isolated virtual environment to practice security
 - Analyzing event data and documenting investigation findings.
 - Understanding the incident investigation workflow.
 
-📂 [View SOC Alert Investigation Lab](./projects/soc-alert-investigation-lab)
+📂 [View SOC Alert Investigation Lab](.projects/soc-alert-investigation-lab/README.md)
 
 ---
 
